@@ -9,7 +9,7 @@ X-rays, and show which part of the scan influenced its answer.
 ## Status
 
 - [x] Project setup
-- [ ] Look at the data
+- [x] Look at the data
 - [ ] Train the model
 - [ ] Test it, including how many pneumonia cases it misses
 - [ ] Heatmap showing what influenced the model
@@ -36,6 +36,14 @@ a folder named `data`. Then:
 
 PneumoniaMNIST at 224 x 224 pixels, from MedMNIST+ (CC BY 4.0): 5,856 chest
 X-rays labelled normal or pneumonia.
+
+| Split | Normal | Pneumonia | Total | Pneumonia share |
+|---|---|---|---|---|
+| Train | 1,214 | 3,494 | 4,708 | 74% |
+| Validation | 135 | 389 | 524 | 74% |
+| Test | 234 | 390 | 624 | 62% |
+
+![Sample X-rays](docs/sample_xrays.png)
 
 Known limits:
 

@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded data and trained models are too big for Git
+data/
+models/
+
+# Secrets
+.env

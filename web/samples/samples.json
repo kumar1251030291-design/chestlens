@@ -1,0 +1,30 @@
+[
+  {
+    "file": "scan_1.png",
+    "label": "normal"
+  },
+  {
+    "file": "scan_2.png",
+    "label": "pneumonia"
+  },
+  {
+    "file": "scan_3.png",
+    "label": "normal"
+  },
+  {
+    "file": "scan_4.png",
+    "label": "pneumonia"
+  },
+  {
+    "file": "scan_5.png",
+    "label": "pneumonia"
+  },
+  {
+    "file": "scan_6.png",
+    "label": "normal"
+  },
+  {
+    "file": "scan_7.png",
+    "label": "normal"
+  }
+]

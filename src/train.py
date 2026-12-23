@@ -14,11 +14,10 @@ import torch
 from torch import nn
 from torch.nn import functional as F
 
-from model import build_model, prepare
+from model import MODEL_FILE, build_model, prepare
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "pneumoniamnist_224.npz"
-MODEL_FILE = ROOT / "models" / "chestlens.pt"
 
 EPOCHS = 6  # how many times the model sees every training scan
 BATCH_SIZE = 32  # how many scans it looks at before each small correction

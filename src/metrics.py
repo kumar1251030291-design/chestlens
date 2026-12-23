@@ -11,9 +11,9 @@ def count_mistakes(labels, predictions):
     false_alarms = 0  # really normal, but the model said pneumonia
 
     for label, prediction in zip(labels, predictions):
-        # YOUR TURN: replace "pass" with two if statements.
-        # Hint 1: a missed case has label 1 and prediction 0.
-        # Hint 2: "missed += 1" adds one to missed.
-        pass
+        if label == 1 and prediction == 0:
+            missed += 1
+        if label == 0 and prediction == 1:
+            false_alarms += 1
 
     return missed, false_alarms

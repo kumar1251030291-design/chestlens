@@ -10,7 +10,7 @@ X-rays, and show which part of the scan influenced its answer.
 
 - [x] Project setup
 - [x] Look at the data
-- [ ] Train the model
+- [x] Train a first model
 - [ ] Test it, including how many pneumonia cases it misses
 - [ ] Heatmap showing what influenced the model
 - [ ] Web app
@@ -29,7 +29,8 @@ Download `pneumoniamnist_224.npz` (214 MB) from the
 a folder named `data`. Then:
 
 ```powershell
-.venv\Scripts\python src\explore_data.py
+.venv\Scripts\python src\explore_data.py   # look at the data
+.venv\Scripts\python src\train.py          # train, saves models\chestlens.pt
 ```
 
 ## Data
